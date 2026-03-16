@@ -1,0 +1,9 @@
+{
+  "hotkey_modifier": "right ctrl",
+  "hotkey_trigger": ";",
+  "hotkey_mode": "toggle",
+  "model": "base",
+  "samplerate": 16000,
+  "auto_enter": false,
+  "notify": false
+}
